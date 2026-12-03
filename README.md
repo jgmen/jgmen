@@ -6,15 +6,15 @@
 
 Hey, I'm João. Mostly writing C these days, the low-level kind. Right now I'm getting into microcontrollers, which so far has been a lot of datasheets and a lot of things not working the first time.
 
-### 🚀 Meet Enhancer
+### Meet Enhancer
 
 My Chrome extension that turns Google Meet into something you can actually work and study in. I got tired of juggling five tabs during calls, so I put it all in one place:
 
-- 🖊️ **Shared canvas**: notes, whiteboards and PDFs everyone edits live
-- 📚 **Study mode**: flashcards and quizzes right inside the call
-- 🎙️ **Recording + captions**: transcription runs locally with Whisper, nothing leaves your machine
-- 📊 **Polls, Q&A** and **annotations** on the tab you're presenting
-- 🤖 A private AI assistant on the side
+- **Shared canvas**: notes, whiteboards and PDFs everyone edits live
+- **Study mode**: flashcards and quizzes right inside the call
+- **Recording + captions**: transcription runs locally with Whisper, nothing leaves your machine
+- **Polls, Q&A** and **annotations** on the tab you're presenting
+- A private AI assistant on the side
 
 <p align="center">
   <a href="https://chromewebstore.google.com/detail/meet-enhancer/aklaelleoebgecnnalfceckleaboohna">
@@ -23,13 +23,13 @@ My Chrome extension that turns Google Meet into something you can actually work 
   <img src="https://img.shields.io/chrome-web-store/v/aklaelleoebgecnnalfceckleaboohna?style=for-the-badge&label=version&color=00599C" alt="Version" />
 </p>
 
-If you try it, I'd love some feedback (or a ⭐ rating on the store, it helps a lot).
+If you try it, I'd love some feedback (or a rating on the store, it helps a lot).
 
-### 🛠️ Other stuff I've built
+### Other stuff I've built
 - [Chess Engine](https://github.com/jgmen/chess_engine) ![Top Language](https://img.shields.io/github/languages/top/jgmen/chess_engine)
 - [Bomberman](https://github.com/jgmen/bomberman-c) ![Top Language](https://img.shields.io/github/languages/top/jgmen/bomberman-c)
 
-### 🔧 Tools of choice
+### Tools of choice
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Embedded](https://img.shields.io/badge/Embedded-333333?style=for-the-badge&logo=probot&logoColor=white)
