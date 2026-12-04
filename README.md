@@ -1,5 +1,3 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A8B9CC,100:00599C&height=120&section=header" width="100%"/>
-
 <p align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00599C&center=true&vCenter=true&width=650&repeat=false&lines=hey%2C+I'm+Jo%C3%A3o+%F0%9F%8D%87;this+page+was+segfault" alt="Typing SVG" /></a>
 </p>
